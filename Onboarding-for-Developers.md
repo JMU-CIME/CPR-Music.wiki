@@ -4,6 +4,28 @@
 1. sqlite
 1. [git](https://git-scm.com/downloads)
 1. [GitHub Desktop](https://desktop.github.com/)
-1. Clone project repositories
+1. Fork project repositories
     1. https://github.com/JMU-CIME/CPR-Music-Backend
     1. https://github.com/JMU-CIME/CPR-Music
+1. clone the forks
+1. start with the backend
+    1. open a terminal (git bash, Terminal, command prompt, powershell)
+        * press <kbd>windows</kbd> + <kbd>R</kbd> this should bring up the `Run Dialog` and type `cmd` and press <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>enter</kbd> to open the command prompt
+    1. Navigate to the backend repo (clone)
+        1. `cd <place where you cloned it`
+        1. `dir` to show the contents 
+        1. or maybe cd .. from there?
+        1. (look in slack to copy perfectly) to create venv
+        1. cd down into the cloned repo again (CPR-Music, or whatever)
+    1. activate venv `..\venv-musiccpr\Scripts\activate.bat`
+    1. install requirements `pip install -r requirements/local.txt` (this may take a while)
+    1. possibly fix base.py
+    1. `python manage.py migrate`
+    1. `python manage.py createsuperuser`
+1. now the front end
+    1. cd into the project
+    1. `npm i` (this will install the dependencies listed in `package.json` (and any of their dependencies, and so on)
+    1. `npm run dev`
+
+## Action Items
+1. Form opinion about usefulness of WSL
