@@ -22,6 +22,7 @@
     1. possibly fix base.py
     1. `python manage.py migrate`
     1. `python manage.py createsuperuser`
+    1. `python manage.py runserver`
 1. now the front end
     1. cd into the project
     1. `npm i` (this will install the dependencies listed in `package.json` (and any of their dependencies, and so on)
