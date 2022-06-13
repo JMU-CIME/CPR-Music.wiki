@@ -25,6 +25,11 @@
 1. now the front end
     1. cd into the project
     1. `npm i` (this will install the dependencies listed in `package.json` (and any of their dependencies, and so on)
+    1. Create a file in the root of the frontend repository called `.env.local` (there should  already be `.env.production` and `.env.development`). In this file, have contents like: 
+        ```
+        SECRET=anythingyouwantexceptImNotSureWhatSymbolsAreOKInHere
+        NEXTAUTH_URL="http://localhost:3000"
+        ```
     1. `npm run dev`
 
 ## Action Items
