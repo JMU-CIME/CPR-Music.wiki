@@ -34,3 +34,9 @@
 
 ## Action Items
 1. Form opinion about usefulness of WSL
+
+## v0 login for testing (back over in https://tele.band)
+1. student: `860f629b`
+1. teacher:
+    * `stewarmc@jmu.edu`
+    * `J66aXbDYq7wHp6Ln2!VeF2CKrVGpwCV3N_NihpV_sApZ8kv2rok8cuLiZHrnAPmF`
