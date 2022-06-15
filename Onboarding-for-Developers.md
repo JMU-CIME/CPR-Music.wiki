@@ -1,6 +1,6 @@
 1. vscode
 1. python 3.8 (not 3.9 or 3.10)
-1. node 16.8 or higher, preferably via installed via nvm
+1. node 16.8+ (but < 17), preferably via installed via nvm or (on windows, which maybe happens automatically) chocolatey
 1. sqlite
 1. [git](https://git-scm.com/downloads)
 1. [GitHub Desktop](https://desktop.github.com/)
@@ -32,6 +32,10 @@
         NEXTAUTH_URL="http://localhost:3000"
         ```
     1. `npm run dev`
+
+## Fix for too new node version on windows
+
+`choco install nodejs.install --version 16.13.0 --allow-downgrade` from [slack](https://lab-lab-lab.slack.com/archives/C03840V096Y/p1655259313927359?thread_ts=1655216949.529019&cid=C03840V096Y)
 
 ## Action Items
 1. Form opinion about usefulness of WSL
