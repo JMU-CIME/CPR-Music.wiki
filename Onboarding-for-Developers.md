@@ -1,6 +1,12 @@
 1. vscode
 1. python 3.8 (not 3.9 or 3.10)
 1. node 16.8+ (but < 17), preferably via installed via nvm or (on windows, which maybe happens automatically) chocolatey
+    ```
+    curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash
+    exec $SHELL
+    nvm install 16
+    nvm use 16
+    ```
 1. sqlite
 1. [git](https://git-scm.com/downloads)
 1. [GitHub Desktop](https://desktop.github.com/)
