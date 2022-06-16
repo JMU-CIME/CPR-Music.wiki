@@ -19,6 +19,7 @@
         1. cd down into the cloned repo again (CPR-Music, or whatever)
     1. activate venv `..\venv-musiccpr\Scripts\activate.bat`
     1. install requirements `pip install -r requirements/local.txt` (this may take a while)
+        1. might need to run `pip install --upgrade pip` before
     1. possibly fix base.py
     1. `python manage.py migrate`
     1. `python manage.py createsuperuser`
