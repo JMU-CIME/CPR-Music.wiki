@@ -27,6 +27,7 @@
     1. install requirements `pip install -r requirements/local.txt` (this may take a while)
         1. might need to run `pip install --upgrade pip` before
     1. possibly fix base.py
+        1. `DATABASE_URL=sqlite:///db.sqlite`
     1. `python manage.py migrate`
     1. `python manage.py createsuperuser`
     1. `python manage.py runserver`
