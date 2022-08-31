@@ -22,7 +22,7 @@
         1. `cd <place where you cloned it`
         1. `dir` to show the contents 
         1. or maybe cd .. from there?
-        1. (look in slack to copy perfectly) to create venv
+        1. create a venv with `python -m venv musiccpr`
         1. cd down into the cloned repo again (CPR-Music, or whatever)
     1. activate venv `..\venv-musiccpr\Scripts\activate.bat`
     1. install requirements `pip install -r requirements/local.txt` (this may take a while)
