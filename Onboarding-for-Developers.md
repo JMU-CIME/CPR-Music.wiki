@@ -1,46 +1,82 @@
+# Onboarding for Developers #
+## Install Required Programs ##
 1. https://sqlitebrowser.org/
-1. vscode
+1. macOS users 
+   1. Probably want to install [Homebrew](https://brew.sh/) (it's good for everything)
+   1. Make sure Xcode is installed from the app store.
+   1. You might need to download the Xcode command line tools from developer.apple.com/
+1. [VS Code](https://code.visualstudio.com/)
 1. python 3.8 (not 3.9 or 3.10)
-1. node 16.8+ (but < 17), preferably via installed via nvm or (on windows, which maybe happens automatically) chocolatey
+   - you could use a Python version manager such as pyenv if you have other versions
+1. node 16.8+ (but < 17), preferably via installed via nvm (Node Package Manager) or 
+   - (on windows, which maybe happens automatically) chocolatey:
     ```
     curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash
     exec $SHELL
     nvm install 16
     nvm use 16
     ```
-1. sqlite
+1. [sqlite](https://www.sqlite.org/index.html)
+   - macOS: `$ brew install sqlite` if you want
+1. [Postgres](https://www.postgresql.org/)
+   1. keep note of the username and password you create in the installation process
+   1. macOS: `$ brew install postgresql` if you want
 1. [git](https://git-scm.com/downloads)
+   1. macOS: `brew install git`
 1. [GitHub Desktop](https://desktop.github.com/)
 1. Fork project repositories
-    1. https://github.com/JMU-CIME/CPR-Music-Backend
-    1. https://github.com/JMU-CIME/CPR-Music
-1. clone the forks
-1. start with the backend
-    1. open a terminal (git bash, Terminal, command prompt, powershell)
-        * press <kbd>windows</kbd> + <kbd>R</kbd> this should bring up the `Run Dialog` and type `cmd` and press <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>enter</kbd> to open the command prompt
-    1. Navigate to the backend repo (clone)
-        1. `cd <place where you cloned it`
-        1. `dir` to show the contents 
-        1. or maybe cd .. from there?
+   1. https://github.com/JMU-CIME/CPR-Music-Backend
+   1. https://github.com/JMU-CIME/CPR-Music
+1. clone the forks onto your local machine
+   - usually `Documents/GitHub` or something
+
+## Set Up the Backend 
+### Setting Up Postgres
+   1. Create .env File in Project Root
+   1. Create file called .env in project root (`/CPR-MUSIC-BACKEND/.env`) with this line: 
+        - `DATABASE_URL=postgres://user:pass@localhost/teleband`
+        - `user` and `pass` are the username and password of the postgres user you created
+   1. Create Postgres Database with your created user
+### Setting up the venv (Virtual Environment)
+   1. open a terminal (git bash, Terminal, command prompt, powershell)
+        * For windows: press <kbd>windows</kbd> + <kbd>R</kbd> this should bring up the `Run Dialog` and type `cmd` and press <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>enter</kbd> to open the command prompt
+   1. Navigate to the backend repo (clone)
+        1. `cd <place where you cloned it>`
+        1. `dir` or `ls` to show the contents to make sure 
+        1. `cd ..` back up so you are in the directory containing the `CPR-Music-Backend` directory
         1. create a venv with `python -m venv venv-musiccpr`
-        1. cd down into the cloned repo again (CPR-Music, or whatever)
-    1. activate venv `..\venv-musiccpr\Scripts\activate.bat`
-    1. install requirements `pip install -r requirements/local.txt` (this may take a while)
+        1. cd down into the cloned repo again `cd CPR-Music-Backend`
+   1. activate venv 
+        - Windows - `..\venv-musiccpr\Scripts\activate.bat`
+        - macOS - `../venv-musiccpr/bin/activate`
+            - if this doesn't work and you have pyenv, perhaps try creating a venv that way
+### Set up the server
+   #### With the activated venv in your `CPR-Music-Backend` directory, do the following:
+   1. install requirements `pip install -r requirements/local.txt` (this may take a while)
         1. might need to run `pip install --upgrade pip` before
-    1. possibly fix base.py
+   1. possibly fix base.py (not sure if this is needed)
         1. `DATABASE_URL=sqlite:///db.sqlite`
-    1. `python manage.py migrate`
-    1. `python manage.py createsuperuser`
-    1. `python manage.py runserver`
-1. now the front end
-    1. cd into the project
-    1. `npm i` (this will install the dependencies listed in `package.json` (and any of their dependencies, and so on)
-    1. Create a file in the root of the frontend repository called `.env.local` (there should  already be `.env.production` and `.env.development`). In this file, have contents like: 
+   1. `python manage.py migrate`
+   1. `python manage.py createsuperuser`
+        1. remember what you put here! Put it in a password manager or something.
+        1. doesn't have to be a real email. (but it has to validate the form)
+   1. `python manage.py runserver`
+   1. Fingers crossed everything worked!
+   1. You need to login to http://127.0.0.1:8000/admin/ not http://127.0.0.1:8000/
+        - Use the username and password you made with your superuser
+## Set up the front end
+   1. cd into the `/CPR-Music/`
+   1. `npm i` (this will install the dependencies listed in `package.json` (and any of their dependencies, and so on)
+   1. Create a file in the root of the frontend repository called `.env.local` (there should  already be `.env.production` and `.env.development`). In this file, have contents like: 
         ```
         SECRET=anythingyouwantexceptImNotSureWhatSymbolsAreOKInHere
         NEXTAUTH_URL="http://localhost:3000"
         ```
-    1. `npm run dev`
+   1. `npm run dev`
+   1. Go to http://localhost:3000
+   1. Everything (*hopefully*) should be peachy!
+
+# You can ignore the rest of this I think
 
 ## Fix for too new node version on windows
 
