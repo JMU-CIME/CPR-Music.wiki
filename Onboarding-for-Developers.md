@@ -1,5 +1,4 @@
-# Onboarding for Developers #
-## Install Required Programs ##
+## Install Required Programs
 1. https://sqlitebrowser.org/
 1. macOS users 
    1. Probably want to install [Homebrew](https://brew.sh/) (it's good for everything)
