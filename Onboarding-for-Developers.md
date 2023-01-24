@@ -33,7 +33,7 @@
 ### Setting Up Postgres
    1. Create file called .env in project root (`/CPR-MUSIC-BACKEND/.env`) with this line: 
         - `DATABASE_URL=postgres://user:pass@localhost/teleband`
-        - `user` and `pass` are the username and password of the postgres user you created
+        - `user` and `pass` are the username and password of the postgres user you created in the pgAdmin program
    1. Create Postgres Database with your created user
 ### Setting up the venv (Virtual Environment)
    1. open a terminal (git bash, Terminal, command prompt, powershell)
