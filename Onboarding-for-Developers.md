@@ -31,7 +31,6 @@
 
 ## Set Up the Backend 
 ### Setting Up Postgres
-   1. Create .env File in Project Root
    1. Create file called .env in project root (`/CPR-MUSIC-BACKEND/.env`) with this line: 
         - `DATABASE_URL=postgres://user:pass@localhost/teleband`
         - `user` and `pass` are the username and password of the postgres user you created
