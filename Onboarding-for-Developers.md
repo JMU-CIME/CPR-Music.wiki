@@ -3,7 +3,7 @@
 1. macOS users 
    1. Probably want to install [Homebrew](https://brew.sh/) (it's good for everything)
    1. Make sure Xcode is installed from the app store.
-   1. You might need to download the Xcode command line tools from developer.apple.com/
+   1. You might need to download the Xcode command line tools from developer.apple.com/ `xcode-select --install`
 1. [VS Code](https://code.visualstudio.com/)
 1. python 3.8 (not 3.9 or 3.10)
    - you could use a Python version manager such as pyenv if you have other versions
