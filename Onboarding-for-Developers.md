@@ -1,10 +1,10 @@
 ## Install Required Programs
 
-##Note: It is beneficial to follow the back-end installation steps even if you only plan on working on the front-end as the front-end won't work without the back-end.
+Note: It is beneficial to follow the back-end installation steps even if you only plan on working on the front-end as the front-end won't work without the back-end.
 
 1. https://sqlitebrowser.org/
 1. macOS users 
-   1. Probably want to install [Homebrew](https://brew.sh/) (it's good for everything) (After the completion of the installation on the     terminal, it'll ask you to run 3 commands. If there's no output after running them, you're probably fine.
+   1. Probably want to install [Homebrew](https://brew.sh/) (it's good for everything) (After the completion of the installation on the     terminal, it'll ask you to run 3 commands. If there's no output after running them, you're probably fine.)
    1. Make sure Xcode is installed from the app store.
    1. You might need to download the Xcode command line tools from developer.apple.com/ `xcode-select --install`
 1. [VS Code](https://code.visualstudio.com/)
