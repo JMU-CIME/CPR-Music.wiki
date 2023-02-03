@@ -34,12 +34,12 @@ Note: It is beneficial to follow the back-end installation steps even if you onl
 
 ## Set Up the Backend 
 ### Setting Up Postgres
-   1. Create file called .env in project root (`/CPR-MUSIC-BACKEND/.env`) with this line: 
-        - `DATABASE_URL=postgres://user:pass@localhost/teleband`
-        - `user` and `pass` are the username and password of the postgres user you created
    1. Download pgAdmin4 from the Homebrew website
        - Once downloaded, open the app and create a master password of your choice (AND BE SURE TO NOT FORGET IT!)
        - Click on create a server and fill out the required red text
+   1. Create file called .env in project root (`/CPR-MUSIC-BACKEND/.env`) with this line: 
+        - `DATABASE_URL=postgres://user:pass@localhost/teleband`
+        - `user` and `pass` are the username and password of the postgres user you created
    1. Create Postgres Database in the pgAdmin program server with your created user
 ### Setting up the venv (Virtual Environment)
    1. open a terminal (git bash, Terminal, command prompt, powershell)
