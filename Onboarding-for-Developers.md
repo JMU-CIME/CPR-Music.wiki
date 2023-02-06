@@ -64,7 +64,7 @@ Note: It is beneficial to follow the back-end installation steps even if you onl
    1. `python3 manage.py createsuperuser`
         1. remember what you put here! Put it in a password manager or something.
         1. doesn't have to be a real email. (but it has to validate the form)
-   1. `python manage.py runserver`
+   1. `python3 manage.py runserver`
    1. Fingers crossed everything worked!
    1. You need to login to http://127.0.0.1:8000/admin/ not http://127.0.0.1:8000/
         - Use the username and password you made with your superuser
