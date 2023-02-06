@@ -18,8 +18,6 @@ Note: It is beneficial to follow the back-end installation steps even if you onl
     nvm install 16
     nvm use 16
     ```
-1. [sqlite](https://www.sqlite.org/index.html)
-   - macOS: `$ brew install sqlite` if you want
 1. [Postgres](https://www.postgresql.org/)
    1. keep note of the username and password you create in the installation process (or when you launch it for the first time)
    1. macOS: `$ brew install postgresql` and `$ brew install --cask pgadmin4` if you want
