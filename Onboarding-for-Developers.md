@@ -17,6 +17,15 @@ Note: It is beneficial to follow the back-end installation steps even if you onl
     nvm install 16
     nvm use 16
     ```
+   - on macOS
+      1. `$ brew install nvm`
+      1. Add nvm to your ~/.zshrc using the instructions that brew gives you after the install.
+    ```
+    export NVM_DIR="$HOME/.nvm"
+    [ -s "$(brew --prefix)/opt/nvm/nvm.sh" ] && \. "$(brew --prefix)/opt/nvm/nvm.sh" # This loads nvm
+    [ -s "$(brew --prefix)/opt/nvm/etc/bash_completion.d/nvm" ] && \. "$(brew --prefix)/opt/nvm/etc/bash_completion.d/nvm" # This loads nvm bash_completion
+    ```
+      1. `$ nvm install 16.x` where x >= 8
 1. [Postgres](https://www.postgresql.org/)
    1. keep note of the username and password you create in the installation process (or when you launch it for the first time)
    1. macOS: `$ brew install postgresql` and `$ brew install --cask pgadmin4` if you want
