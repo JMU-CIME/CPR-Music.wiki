@@ -58,8 +58,6 @@ Note: It is beneficial to follow the back-end installation steps even if you onl
    #### With the activated venv in your `CPR-Music-Backend` directory, do the following:
    1. install requirements `pip3 install -r requirements/local.txt` (this may take a while)
         1. might need to run `pip3 install --upgrade pip` before
-   1. possibly fix base.py (not sure if this is needed)
-        1. `DATABASE_URL=sqlite:///db.sqlite`
    1. `python3 manage.py migrate`
    1. `python3 manage.py createsuperuser`
         1. remember what you put here! Put it in a password manager or something.
