@@ -48,7 +48,7 @@ Note: It is beneficial to follow the back-end installation steps even if you onl
         1. `cd <place where you cloned it>`
         1. `dir` or `ls` to show the contents to make sure 
         1. `cd ..` back up so you are in the directory containing the `CPR-Music-Backend` directory
-        1. create a venv with `python -m venv venv-musiccpr`
+        1. create a venv with `python3 -m venv venv-musiccpr`
         1. cd down into the cloned repo again `cd CPR-Music-Backend`
    1. activate venv 
         - Windows - `..\venv-musiccpr\Scripts\activate.bat`
@@ -56,12 +56,12 @@ Note: It is beneficial to follow the back-end installation steps even if you onl
             - if this doesn't work and you have pyenv, perhaps try creating a venv that way
 ### Set up the server
    #### With the activated venv in your `CPR-Music-Backend` directory, do the following:
-   1. install requirements `pip install -r requirements/local.txt` (this may take a while)
-        1. might need to run `pip install --upgrade pip` before
+   1. install requirements `pip3 install -r requirements/local.txt` (this may take a while)
+        1. might need to run `pip3 install --upgrade pip` before
    1. possibly fix base.py (not sure if this is needed)
         1. `DATABASE_URL=sqlite:///db.sqlite`
-   1. `python manage.py migrate`
-   1. `python manage.py createsuperuser`
+   1. `python3 manage.py migrate`
+   1. `python3 manage.py createsuperuser`
         1. remember what you put here! Put it in a password manager or something.
         1. doesn't have to be a real email. (but it has to validate the form)
    1. `python manage.py runserver`
