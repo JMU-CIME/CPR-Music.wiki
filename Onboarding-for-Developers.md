@@ -36,7 +36,7 @@ Note: It is beneficial to follow the back-end installation steps even if you onl
    1. https://github.com/JMU-CIME/CPR-Music-Backend
    1. https://github.com/JMU-CIME/CPR-Music
 1. clone the forks onto your local machine
-   - usually `Documents/GitHub` or something
+   - usually `Documents/GitHub` or something (I usually consider putting them "side-by-side" in the filesystem)
 
 ## Set Up the Backend 
 ### Setting Up Postgres
