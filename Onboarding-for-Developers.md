@@ -52,6 +52,7 @@ Note: It is beneficial to follow the back-end installation steps even if you onl
         * For windows: press <kbd>windows</kbd> + <kbd>R</kbd> this should bring up the `Run Dialog` and type `cmd` and press <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>enter</kbd> to open the command prompt
    1. Navigate to the backend repo (clone)
         1. `cd <place where you cloned it>`
+        1. get the accompaniments files from a teammate and put them in `<place where you cloned backend>/teleband/media/accompaniments`
         1. `dir` or `ls` to show the contents to make sure 
         1. `cd ..` back up so you are in the directory containing the `CPR-Music-Backend` directory
         1. create a venv with `python3 -m venv venv-musiccpr`
