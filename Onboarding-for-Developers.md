@@ -9,11 +9,15 @@ Note: It is beneficial to follow the back-end installation steps even if you onl
       1. Use `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/uninstall.sh)" ` in terminal to uninstall.
       1. Then reinstall with `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"` 
    1. Make sure Xcode is installed from the app store.
-   1. You might need to download the Xcode command line tools from developer.apple.com/ `xcode-select --install`
+   1. You might need to download the Xcode command line tools from developer.apple.com/ `xcode-select --install`.
 1. [VS Code](https://code.visualstudio.com/)
 1. python 3.8 (not 3.9 or 3.10)
    - as we are using an older version of python, it's useful to have a version manager such as asdf or pyenv
    1. Install [asdf](https://asdf-vm.com/guide/getting-started.html). 
+   1. Install python dependencies with `brew install openssl readline sqlite3 xz zlib tcl-tk`.
+   1. Then you can install the python plugin through asdf with `asdf add plugin python`.
+   1. Once the plugin is installed, you need to install a python version 3.8. Use `asdf install python 3.8.16`.
+
 1. node 16.8+ (but < 17), preferably via installed via nvm (Node Package Manager) or 
    - (on windows, which maybe happens automatically) chocolatey:
     ```
