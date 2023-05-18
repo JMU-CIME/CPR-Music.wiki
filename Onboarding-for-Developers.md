@@ -11,7 +11,7 @@ Note: It is beneficial to follow the back-end installation steps even if you onl
    1. Make sure Xcode is installed from the app store.
    1. You might need to download the Xcode command line tools from developer.apple.com/ `xcode-select --install`.
 1. [VS Code](https://code.visualstudio.com/)
-1. python 3.8 (not 3.9 or 3.10)
+1. python 3.8 (not 3.9 or 3.10) (MAC and LINUX users for now)
    - as we are using an older version of python, it's useful to have a version manager such as asdf or pyenv
    1. Install [asdf](https://asdf-vm.com/guide/getting-started.html). 
    1. Install python dependencies with `brew install openssl readline sqlite3 xz zlib tcl-tk`.
