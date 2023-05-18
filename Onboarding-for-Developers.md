@@ -37,7 +37,7 @@ Note: It is beneficial to follow the back-end installation steps even if you onl
       1. `$ nvm install 16.x` where x >= 8
 1. [Postgres](https://www.postgresql.org/)
    1. keep note of the username and password you create in the installation process (or when you launch it for the first time)
-   1. macOS: `$ brew install postgresql` and `$ brew install --cask pgadmin4` if you want
+   1. macOS: `$ brew install postgresql` and `$ brew install --cask pgadmin4` if you want (pgadmin is a GUI for postgres)
 1. [git](https://git-scm.com/downloads)
    1. macOS: `brew install git`
 1. [GitHub Desktop](https://desktop.github.com/)
