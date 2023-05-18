@@ -4,11 +4,16 @@ Note: It is beneficial to follow the back-end installation steps even if you onl
 
 1. macOS users 
    1. Probably want to install [Homebrew](https://brew.sh/) (it's good for everything) (After the completion of the installation on the     terminal, it'll ask you to run 3 commands. If there's no output after running them, you're probably fine.)
+      1. To verify that Homebrew is installed, you can run `$ brew -v` to see version information.
+      1. IF YOU HAVE AN M1 MAC and your computer inherited Homebrew from a non-M1 device, you'll probably need to uninstall and reinstall it.
+      1. Use `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/uninstall.sh)" ` in terminal to uninstall.
+      1. Then reinstall with `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"` 
    1. Make sure Xcode is installed from the app store.
    1. You might need to download the Xcode command line tools from developer.apple.com/ `xcode-select --install`
 1. [VS Code](https://code.visualstudio.com/)
 1. python 3.8 (not 3.9 or 3.10)
-   - you could use a Python version manager such as pyenv if you have other versions
+   - as we are using an older version of python, it's useful to have a version manager such as asdf or pyenv
+   1. Install [asdf](https://asdf-vm.com/guide/getting-started.html). 
 1. node 16.8+ (but < 17), preferably via installed via nvm (Node Package Manager) or 
    - (on windows, which maybe happens automatically) chocolatey:
     ```
