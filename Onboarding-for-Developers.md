@@ -44,8 +44,11 @@ Note: It is beneficial to follow the back-end installation steps even if you onl
 1. Fork project repositories
    1. https://github.com/JMU-CIME/CPR-Music-Backend
    1. https://github.com/JMU-CIME/CPR-Music
-1. clone the forks onto your local machine
-   - usually `Documents/GitHub` or something (I usually consider putting them "side-by-side" in the filesystem)
+1. Clone the forks onto your local machine.
+   1. You can find the appropriate URL by clicking on the green 'Code' button at the top right of your Github screen. Ensure that the 'Local' and 'SSH' tabs are selected, then copy the address you see there.
+   1. Open SourceTree on your computer, and choose "New" then "Clone from URL". Paste the address you just copied. You'll also need to choose a destination path.
+   - you might put it in `Documents/GitHub` or something like that (I usually consider putting them "side-by-side" in the filesystem).
+   1. Press 'Clone'.
 
 ## Set Up the Backend 
 ### Setting Up Postgres
@@ -57,27 +60,28 @@ Note: It is beneficial to follow the back-end installation steps even if you onl
         - `user` and `pass` are the username and password of the postgres user you created
    1. Create Postgres Database in the pgAdmin program server with your created user
 ### Setting up the venv (Virtual Environment)
-   1. open a terminal (git bash, Terminal, command prompt, powershell)
+   1. Open a terminal (git bash, Terminal, command prompt, powershell)
         * For windows: press <kbd>windows</kbd> + <kbd>R</kbd> this should bring up the `Run Dialog` and type `cmd` and press <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>enter</kbd> to open the command prompt
-   1. Navigate to the backend repo (clone)
-        1. `cd <place where you cloned it>`
-        1. get the accompaniments files from a teammate and put them in `<place where you cloned backend>/teleband/media/accompaniments`
-        1. `dir` or `ls` to show the contents to make sure 
-        1. `cd ..` back up so you are in the directory containing the `CPR-Music-Backend` directory
-        1. create a venv with `python3 -m venv venv-musiccpr`
-        1. cd down into the cloned repo again `cd CPR-Music-Backend`
-   1. activate venv 
-        - Windows - `..\venv-musiccpr\Scripts\activate.bat`
-        - macOS - `../venv-musiccpr/bin/activate`
+   1. Navigate to the backend repo (the clone on your machine).
+        1. Use `cd <place where you cloned it>`.
+        1. Get the accompaniments files from a teammate and put them in `<place where you cloned backend>/teleband/media/accompaniments`.
+        1. Use `dir` or `ls` to show the contents to make sure they were moved.
+        1. Use `cd ..` to back up so you are in the directory containing the `CPR-Music-Backend` directory.
+        1. Create a venv with `python3 -m venv venv-musiccpr`.
+        1. cd down into the cloned repo again: `cd CPR-Music-Backend`.
+   1. Activate venv. (Note that you may have to do this frequently/each time you start working on the project)
+        - Windows - `..\venv-musiccpr\Scripts\activate.bat`.
+        - macOS - `source ../venv-musiccpr/bin/activate`.
+            - If the server has been activated and everything worked, your command prompt should change.
             - if this doesn't work and you have pyenv, perhaps try creating a venv that way
 ### Set up the server
    #### With the activated venv in your `CPR-Music-Backend` directory, do the following:
-   1. install requirements `pip3 install -r requirements/local.txt` (this may take a while)
-        1. might need to run `pip3 install --upgrade pip` before
+   1. Install requirements `pip3 install -r requirements/local.txt` (this may take a while)
+        1. You might need to run `pip3 install --upgrade pip` beforehand.
    1. `python3 manage.py migrate`
    1. `python3 manage.py createsuperuser`
         1. remember what you put here! Put it in a password manager or something.
-        1. doesn't have to be a real email. (but it has to validate the form)
+        1. doesn't have to be a real email (but it has to validate the form).
    1. `python3 manage.py runserver`
    1. Fingers crossed everything worked!
    1. You need to login to http://127.0.0.1:8000/admin/ not http://127.0.0.1:8000/
