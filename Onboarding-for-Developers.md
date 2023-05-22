@@ -16,9 +16,9 @@ Note: It is beneficial to follow the back-end installation steps even if you onl
    1. Install [asdf](https://asdf-vm.com/guide/getting-started.html). 
    1. Install python dependencies with `brew install openssl readline sqlite3 xz zlib tcl-tk`.
    1. Then you can install the python plugin through asdf with `asdf add plugin python`.
-   1. Once the plugin is installed, you need to install a python version 3.8. Use `asdf install python 3.8.16`.
+   1. Once the plugin is installed, you need to install a python version 3.8. Use `asdf install python 3.8.16` (or other 3.8.? version of choice).
 
-1. node 16.8+ (but < 17), preferably via installed via nvm (Node Package Manager) or 
+1. node 16.8+ (but < 17), preferably installed via nvm (Node Package Manager) or 
    - (on windows, which maybe happens automatically) chocolatey:
     ```
     curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash
