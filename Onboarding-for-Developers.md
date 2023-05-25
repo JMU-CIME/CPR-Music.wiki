@@ -55,6 +55,11 @@ Note: It is beneficial to follow the back-end installation steps even if you onl
    1. Download pgAdmin4 from the Homebrew website
        - Once downloaded, open the app and create a master password of your choice (AND BE SURE TO NOT FORGET IT!)
        - Click on create a server and fill out the required red text
+           - First tab: name the connection something like `local` or `MusicCPR`
+           - connection tab
+               - server: `localhost`
+               - port: `5432`
+               - user: if you installed with homebrew on a mac, the username and pw are your macos username and pw, otherwise the username is probably `postgres` and the password was likely something you were prompted for when installing postgres
    1. Create file called .env in project root (`/CPR-MUSIC-BACKEND/.env`) with this line: 
         - `DATABASE_URL=postgres://user:pass@localhost/teleband`
         - `user` and `pass` are the username and password of the postgres user you created
