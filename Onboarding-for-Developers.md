@@ -2,6 +2,8 @@
 
 Note: It is beneficial to follow the back-end installation steps even if you only plan on working on the front-end as the front-end won't work without the back-end.
 
+Note: Skip to "Daily Start-Up Guide" for returning users who have already completed these steps
+
 1. macOS users 
    1. Probably want to install [Homebrew](https://brew.sh/) (it's good for everything) (After the completion of the installation on the     terminal, it'll ask you to run 3 commands. If there's no output after running them, you're probably fine.)
       1. To verify that Homebrew is installed, you can run `$ brew -v` to see version information.
@@ -102,6 +104,22 @@ Note: It is beneficial to follow the back-end installation steps even if you onl
    1. `npm run dev`
    1. Go to http://localhost:3000
    1. Everything (*hopefully*) should be peachy!
+
+### Daily Start-up Guide (Edited by Luke Hennessy for Windows after completing above steps)
+1. Start-Up Back End in CMD Prompt (others might work but PowerShell has issues)
+* CD into the directory with CPR-Music-Backend
+* Run the command `..\venv\venv-musiccpr\Scripts\activate.bat` and make sure it has started up the virtual environment successfully
+* Run the command `python manage.py runserver`
+* Don't quit the Back-End while working
+2. Start-Up front end in a different terminal (I used the terminal in VS CODE)
+* CD into the directory with CPR-Music
+* Run the command `npm run dev`
+* Go to http://localhost:3000
+* Have fun working :)
+
+
+
+
 
 # You can ignore the rest of this I think
 
