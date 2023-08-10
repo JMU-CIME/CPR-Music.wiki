@@ -105,7 +105,7 @@ Note: Skip to "Daily Start-Up Guide" for returning users who have already comple
    1. Go to http://localhost:3000
    1. Everything (*hopefully*) should be peachy!
 
-### Daily Start-up Guide (Edited by Luke Hennessy for Windows after completing above steps)
+# Daily Start-up Guide (Edited by Luke Hennessy for Windows after completing above steps)
 1. Start-Up Back End in CMD Prompt (others might work but PowerShell has issues)
 * CD into the directory with CPR-Music-Backend
 * Run the command `..\venv\venv-musiccpr\Scripts\activate.bat` and make sure it has started up the virtual environment successfully
