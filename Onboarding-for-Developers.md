@@ -107,15 +107,16 @@ Note: Skip to "Daily Start-Up Guide" for returning users who have already comple
 
 # Daily Start-up Guide
 1. Start-Up Back End in CMD Prompt (others might work but PowerShell has issues)
-* CD into the directory with CPR-Music-Backend
-* Run the command `..\venv\venv-musiccpr\Scripts\activate.bat` and make sure it has started up the virtual environment successfully
-* Run the command `python manage.py runserver`
-* Don't quit the Back-End while working
+    * CD into the directory with CPR-Music-Backend
+    * Run the command `..\venv\venv-musiccpr\Scripts\activate.bat` and make sure it has started up the virtual environment successfully
+    * `python3 manage.py migrate`
+    * Run the command `python manage.py runserver`
+    * Don't quit the Back-End while working
 2. Start-Up front end in a different terminal (I used the terminal in VS CODE)
-* CD into the directory with CPR-Music
-* Run the command `npm run dev`
-* Go to http://localhost:3000
-* Have fun working :)
+    * CD into the directory with CPR-Music
+    * Run the command `npm run dev`
+    * Go to http://localhost:3000
+    * Have fun working :)
 
 
 
