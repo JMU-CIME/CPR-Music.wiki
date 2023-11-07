@@ -1,4 +1,4 @@
-## Install Required Programs
+## Install Required Programs nonsense
 
 Note: It is beneficial to follow the back-end installation steps even if you only plan on working on the front-end as the front-end won't work without the back-end.
 
